@@ -60,7 +60,7 @@ def get_client():
     if _client is None:
         from google import genai
 
-        if not (os.getenv("GEMINI_API_KEY") or os.getenv("AQ.Ab8RN6IctafVlMyNDBGyBv8fYWM39xr8VuEUez6_jv6y31li1g")):
+        if not (os.getenv("GEMINI_API_KEY")):
             sys.exit("Не знайдено ключ API. Встановіть змінну середовища GEMINI_API_KEY.")
         _client = genai.Client()
     return _client
